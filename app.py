@@ -186,6 +186,21 @@ st.markdown("""
 # ============================================
 
 st.sidebar.title("🌌 Cosmic Atlas")
+st.sidebar.markdown(
+    """
+    <div style="
+        text-align: center;
+        padding: 12px 0 4px 0;
+        color: #AAB8D0;
+        font-size: 12px;
+        border-top: 1px solid #26365C;
+        margin-top: 15px;
+    ">
+        Cosmic Atlas • Version 1.0
+    </div>
+    """,
+    unsafe_allow_html=True
+)
 st.sidebar.caption("Your personal universe explorer")
 
 navigation = [
