@@ -87,35 +87,25 @@ st.markdown("""
 
 <style>
 
+
     [data-testid="stSidebar"] div[role="radiogroup"] {
         gap: 8px;
     }
     
     [data-testid="stSidebar"] div[role="radiogroup"] label {
-        background-color: transparent;
-        border: 1px solid transparent;
+        background-color: #2457A6;
+        border: 1px solid #4685E5;
         border-radius: 8px;
         padding: 10px 12px;
+        color: white;
+        font-weight: 600;
         transition: background-color 0.2s ease;
     }
     
     
-    [data-testid="stSidebar"] div[role="radiogroup"] label:has(input:checked) {
-        background-color: #2457A6;
-        border: 1px solid #4685E5;
-        color: white;
-        font-weight: 600;
-    }
-    
-    
     [data-testid="stSidebar"] div[role="radiogroup"] label:hover {
-        background-color: #263F6B;
-        border-color: #42649B;
-    }
-    
-    
-    [data-testid="stSidebar"] div[role="radiogroup"] label:has(input:checked):hover {
         background-color: #306CC2;
+        border-color: #70A5F5;
     }
 
     .stApp {
