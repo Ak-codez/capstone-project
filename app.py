@@ -83,6 +83,45 @@ collections = {
 # ============================================
 
 st.markdown("""
+
+
+/* SIDEBAR NAVIGATION BUTTONS */
+
+[data-testid="stSidebar"] div[role="radiogroup"] {
+    gap: 8px;
+}
+
+[data-testid="stSidebar"] div[role="radiogroup"] label {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 10px 12px;
+    transition: background-color 0.2s ease;
+}
+
+/* Highlight the currently selected page */
+
+[data-testid="stSidebar"] div[role="radiogroup"] label:has(input:checked) {
+    background-color: #2457A6;
+    border: 1px solid #4685E5;
+    color: white;
+    font-weight: 600;
+}
+
+/* Hover effect for other navigation options */
+
+[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background-color: #263F6B;
+    border-color: #42649B;
+}
+
+/* Keep selected item highlighted on hover */
+
+[data-testid="stSidebar"] div[role="radiogroup"] label:has(input:checked):hover {
+    background-color: #306CC2;
+}
+
+
 <style>
 
     .stApp {
