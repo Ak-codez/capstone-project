@@ -108,6 +108,23 @@ st.markdown("""
         border-color: #70A5F5;
     }
 
+
+
+    div[data-testid="stRadio"] div[role="radiogroup"] label {
+        background-color: #2457A6;
+        border: 1px solid #4685E5;
+        border-radius: 8px;
+        padding: 10px 12px;
+        color: white;
+        transition: background-color 0.2s ease;
+    }
+    
+    
+    div[data-testid="stRadio"] div[role="radiogroup"] label:hover {
+        background-color: #306CC2;
+        border-color: #70A5F5;
+    }
+
     .stApp {
         background-color: #0B1024;
         color: #E7EAFB;
